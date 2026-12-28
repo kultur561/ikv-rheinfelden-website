@@ -255,6 +255,14 @@
 
     {% for beitrag in beitraege %}
       <article>
+        {% if beitrag.data.image %}
+  <img
+    src="{{ beitrag.data.image }}"
+    alt="Titelbild: {{ beitrag.data.title }}"
+    loading="lazy"
+    style="width:100%; max-height:300px; object-fit:cover; border-radius:10px;"
+  >
+{% endif %}
         <h3>
           <a href="{{ beitrag.url }}">{{ beitrag.data.title }}</a>
         </h3>
