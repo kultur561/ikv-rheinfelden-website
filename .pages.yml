@@ -19,6 +19,10 @@ content:
       - name: description
         label: Kurzbeschreibung
         type: text
+      - name: image
+        label: Titelbild
+        type: image
+        required: false
       - name: body
         label: Inhalt
         type: rich-text
