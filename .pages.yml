@@ -40,6 +40,14 @@ content:
       - name: date
         label: Datum
         type: date
+      - name: time
+        label: Uhrzeit
+        type: string
+        required: false
+      - name: location
+        label: Veranstaltungsort
+        type: string
+        required: false
       - name: description
         label: Beschreibung
         type: text
