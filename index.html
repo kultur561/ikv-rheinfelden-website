@@ -77,21 +77,45 @@
     </p>
   </section>
 
-  <section id="aktuelles">
-    <h2>Aktuelles</h2>
-    <p>
-      Hier informieren wir künftig über Neuigkeiten
-      und Aktivitäten unseres Vereins.
-    </p>
-  </section>
+ <section id="aktuelles">
+  <h2>Aktuelles</h2>
+
+  {% set beitraege = collections.aktuelles | reverse %}
+
+  {% for beitrag in beitraege %}
+    <article>
+      <h3>
+        <a href="{{ beitrag.url }}">
+          {{ beitrag.data.title }}
+        </a>
+      </h3>
+      <p>{{ beitrag.data.description }}</p>
+      <a href="{{ beitrag.url }}">Weiterlesen →</a>
+    </article>
+  {% else %}
+    <p>Aktuell liegen keine neuen Mitteilungen vor.</p>
+  {% endfor %}
+</section>
 
   <section id="veranstaltungen">
-    <h2>Veranstaltungen</h2>
-    <p>
-      Informationen zu unseren kommenden
-      Veranstaltungen werden hier veröffentlicht.
-    </p>
-  </section>
+  <h2>Veranstaltungen</h2>
+
+  {% for veranstaltung in collections.veranstaltungen %}
+    {% if veranstaltung.data.title != "Beispielveranstaltung" %}
+      <article>
+        <h3>
+          <a href="{{ veranstaltung.url }}">
+            {{ veranstaltung.data.title }}
+          </a>
+        </h3>
+        <p>{{ veranstaltung.data.description }}</p>
+        <a href="{{ veranstaltung.url }}">Mehr erfahren →</a>
+      </article>
+    {% endif %}
+  {% else %}
+    <p>Neue Veranstaltungstermine folgen.</p>
+  {% endfor %}
+</section>
 
   <section id="kontakt">
     <h2>Kontakt</h2>
