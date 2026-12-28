@@ -293,6 +293,17 @@
               {{ veranstaltung.data.title }}
             </a>
           </h3>
+          {% if veranstaltung.data.date %}
+  <p>📅 Datum: {{ veranstaltung.data.date | date }}</p>
+{% endif %}
+
+{% if veranstaltung.data.time %}
+  <p>🕒 Uhrzeit: {{ veranstaltung.data.time }}</p>
+{% endif %}
+
+{% if veranstaltung.data.location %}
+  <p>📍 Ort: {{ veranstaltung.data.location }}</p>
+{% endif %}
           <p>{{ veranstaltung.data.description }}</p>
           <a href="{{ veranstaltung.url }}">Mehr erfahren →</a>
         </article>
