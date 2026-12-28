@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Entdecken Sie Rheinfelden (Baden), die Heimatstadt des Islamischen Kulturvereins Rheinfelden.">
-  <title>Rheinfelden (Baden) | Islamischer Kulturverein Rheinfelden</title>
+  <meta name="description" content="Rheinfelden (Baden) kennenlernen – die Heimatstadt des Islamischen Kulturvereins Rheinfelden.">
+  <title>Rheinfelden (Baden) | IKV Rheinfelden</title>
 
   <style>
     :root {
@@ -30,9 +30,10 @@
       margin: auto;
     }
 
-    header {
+    header, footer {
       background: var(--navy);
-      padding: 24px 0;
+      color: white;
+      padding: 25px 20px;
     }
 
     nav {
@@ -40,18 +41,23 @@
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 20px;
+      gap: 15px;
     }
 
-    nav a {
+    nav a, footer a {
       color: white;
       text-decoration: none;
-      margin-right: 15px;
     }
 
     .brand {
-      font-weight: bold;
       font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
     }
 
     .hero {
@@ -63,16 +69,10 @@
 
     .hero h1 {
       font-size: clamp(2rem, 5vw, 3.2rem);
-      margin: 0 0 15px;
+      margin: 0;
     }
 
-    .hero p {
-      font-size: 1.2rem;
-    }
-
-    main {
-      padding: 45px 0;
-    }
+    main { padding: 45px 0; }
 
     section {
       background: white;
@@ -82,10 +82,7 @@
       box-shadow: 0 5px 20px rgba(0,0,0,0.04);
     }
 
-    h2 {
-      color: var(--navy);
-      margin-top: 0;
-    }
+    h2 { color: var(--navy); }
 
     h2::after {
       content: "";
@@ -105,14 +102,176 @@
     .card {
       background: #f0f6f7;
       border-top: 3px solid var(--teal);
-      padding: 25px;
       border-radius: 8px;
+      padding: 25px;
     }
 
-    .card h3 {
-      color: var(--navy);
-      margin-top: 0;
+    .card h3 { color: var(--navy); }
+
+    .button {
+      display: inline-block;
+      background: var(--teal);
+      color: white;
+      padding: 13px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
     }
 
-    .highlight {
-      background
+    .button:hover { background: var(--navy); }
+
+    footer { text-align: center; }
+
+    @media (max-width: 700px) {
+      nav { flex-direction: column; }
+      .menu { justify-content: center; }
+      .cards { grid-template-columns: 1fr; }
+      section { padding: 24px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav class="container" aria-label="Hauptnavigation">
+    <a class="brand" href="/">IKV Rheinfelden</a>
+
+    <div class="menu">
+      <a href="/">Startseite</a>
+      <a href="/ueber-uns/">Über uns</a>
+      <a href="/#aktuelles">Aktuelles</a>
+      <a href="/#veranstaltungen">Veranstaltungen</a>
+      <a href="/#kontakt">Kontakt</a>
+    </div>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Rheinfelden (Baden)</h1>
+  <p>Unsere Stadt am Hochrhein</p>
+</div>
+
+<main class="container">
+
+  <section>
+    <h2>Willkommen in Rheinfelden</h2>
+
+    <p>
+      Rheinfelden (Baden) liegt im Süden Deutschlands,
+      direkt am Hochrhein und an der Grenze zur Schweiz.
+    </p>
+
+    <p>
+      Die Stadt verbindet eine attraktive Lage am Rhein
+      mit einem vielfältigen kulturellen und
+      gesellschaftlichen Leben.
+    </p>
+
+    <p>
+      Auch unser Islamischer Kulturverein Rheinfelden
+      hat hier seine Heimat.
+    </p>
+  </section>
+
+  <section>
+    <h2>Unsere Stadt kennenlernen</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Stadt am Rhein</h3>
+        <p>
+          Der Rhein prägt die Landschaft und verbindet
+          Rheinfelden (Baden) mit dem schweizerischen
+          Rheinfelden.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Geschichte und Entwicklung</h3>
+        <p>
+          Rheinfelden (Baden) entwickelte sich zu
+          einem wichtigen Industrie- und Wirtschaftsstandort
+          am Hochrhein.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Kultur und Freizeit</h3>
+        <p>
+          Die Stadt bietet Möglichkeiten für
+          Kultur, Bildung, Freizeit und Begegnung.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Gemeinschaft und Vielfalt</h3>
+        <p>
+          Menschen unterschiedlicher Herkunft
+          gestalten gemeinsam das gesellschaftliche
+          Leben in Rheinfelden.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Unser Verein in Rheinfelden</h2>
+
+    <p>
+      Als Islamischer Kulturverein möchten wir
+      einen positiven Beitrag zum kulturellen
+      und gesellschaftlichen Leben unserer Stadt leisten.
+    </p>
+
+    <p>
+      Begegnung, gegenseitiger Respekt und
+      interkultureller Austausch gehören zu
+      unseren wichtigsten Vereinszielen.
+    </p>
+  </section>
+
+  <section>
+    <h2>Offizielle Webseite der Stadt Rheinfelden</h2>
+
+    <p>
+      Möchten Sie Rheinfelden näher kennenlernen?
+      Auf der offiziellen Stadtwebseite finden Sie
+      Informationen zu Geschichte, Kultur,
+      Freizeit und Stadtverwaltung.
+    </p>
+
+    <p>
+      <a
+        class="button"
+        href="https://www.rheinfelden.de/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Stadt Rheinfelden entdecken ↗
+      </a>
+    </p>
+
+    <small>
+      Externer Link zur Stadt Rheinfelden (Baden).
+      Unsere Vereinswebseite ist ein unabhängiges Angebot.
+    </small>
+  </section>
+
+</main>
+
+<footer>
+  <p><strong>Islamischer Kulturverein Rheinfelden</strong></p>
+  <p>Begegnung · Bildung · Kultur · Gemeinschaft</p>
+
+  <p>
+    <a href="/impressum/">Impressum (Testversion)</a>
+    &nbsp; | &nbsp;
+    <a href="/datenschutz/">Datenschutz (Testversion)</a>
+  </p>
+</footer>
+
+</body>
+</html>
