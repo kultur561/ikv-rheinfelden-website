@@ -1,0 +1,44 @@
+media:
+  input: media
+  output: /media
+
+content:
+  - name: aktuelles
+    label: Aktuelles
+    type: collection
+    path: content/aktuelles
+    format: yaml-frontmatter
+    fields:
+      - name: title
+        label: Titel
+        type: string
+        required: true
+      - name: date
+        label: Datum
+        type: date
+      - name: description
+        label: Kurzbeschreibung
+        type: text
+      - name: body
+        label: Inhalt
+        type: rich-text
+
+  - name: veranstaltungen
+    label: Veranstaltungen
+    type: collection
+    path: content/veranstaltungen
+    format: yaml-frontmatter
+    fields:
+      - name: title
+        label: Titel
+        type: string
+        required: true
+      - name: date
+        label: Datum
+        type: date
+      - name: description
+        label: Beschreibung
+        type: text
+      - name: body
+        label: Inhalt
+        type: rich-text
