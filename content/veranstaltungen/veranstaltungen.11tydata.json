@@ -1,0 +1,5 @@
+{
+  "layout": "layouts/beitrag.njk",
+  "tags": ["veranstaltungen"],
+  "permalink": "/veranstaltungen/{{ page.fileSlug }}/index.html"
+}
