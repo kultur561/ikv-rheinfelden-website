@@ -42,6 +42,14 @@
 
   <article>
     <h1>{{ title }}</h1>
+    {% if image %}
+  <img
+    src="{{ image }}"
+    alt="Titelbild: {{ title }}"
+    loading="lazy"
+    style="width:100%; height:auto; max-height:450px; object-fit:cover; border-radius:10px; margin:20px 0;"
+  >
+{% endif %}
 
     {% if date %}
       <p>Veröffentlicht am {{ date | date("dd.MM.yyyy") }}</p>
