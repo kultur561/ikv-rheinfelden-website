@@ -280,6 +280,14 @@
     {% for veranstaltung in collections.veranstaltungen %}
       {% if veranstaltung.data.title != "Beispielveranstaltung" %}
         <article>
+          {% if veranstaltung.data.image %}
+  <img
+    src="{{ veranstaltung.data.image }}"
+    alt="Titelbild: {{ veranstaltung.data.title }}"
+    loading="lazy"
+    style="width:100%; max-height:300px; object-fit:cover; border-radius:10px;"
+  >
+{% endif %}
           <h3>
             <a href="{{ veranstaltung.url }}">
               {{ veranstaltung.data.title }}
