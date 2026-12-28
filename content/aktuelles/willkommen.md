@@ -4,6 +4,7 @@ date: 2026-12-28
 description: >-
   Herzlich willkommen! Hier finden Sie aktuelle Informationen, Neuigkeiten und
   Veranstaltungen unseres Vereins
+image: /media/Test IKV.jpg
 ---
 # Herzlich willkommen!
 
