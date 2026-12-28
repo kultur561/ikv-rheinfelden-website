@@ -1,0 +1,5 @@
+{
+  "layout": "layouts/beitrag.njk",
+  "tags": ["aktuelles"],
+  "permalink": "/aktuelles/{{ page.fileSlug }}/index.html"
+}
