@@ -92,7 +92,18 @@
       font-size: clamp(2rem, 5vw, 3.3rem);
       line-height: 1.2;
       margin: 0 0 22px;
+      animation: titelErscheinen 1.2s ease-out both;
     }
+    @keyframes titelErscheinen {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
     .hero p {
       font-size: 1.15rem;
