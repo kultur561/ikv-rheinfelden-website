@@ -67,19 +67,43 @@
 
     nav a:hover { color: var(--gold); }
 
-    .hero {
-      position: relative;
-      overflow: hidden;
-      background:
-  linear-gradient(rgba(10, 45, 35, 0.55), rgba(10, 45, 35, 0.55)),
-  url("/media/Designer.png?v=2") center / cover no-repeat;
-      color: white;
-      text-align: center;
-      padding: 95px 20px;
-    }
+ .hero {
+  position: relative;
+  overflow: hidden;
+  background: #103d32;
+  color: white;
+  text-align: center;
+  padding: 95px 20px;
+}
 
   .hero::before {
-  display: none;
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      rgba(10, 45, 35, 0.55),
+      rgba(10, 45, 35, 0.55)
+    ),
+    url("/media/Designer.png?v=2") center / cover no-repeat;
+  animation: bildZoom 20s ease-in-out infinite alternate;
+  transform-origin: center;
+  pointer-events: none;
+}
+
+@keyframes bildZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero::before {
+    animation: none;
+  }
 }
 
     .hero-content {
