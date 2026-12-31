@@ -4,7 +4,7 @@ date: 2026-12-28
 description: >-
   Herzlich willkommen! Hier finden Sie aktuelle Informationen, Neuigkeiten und
   Veranstaltungen unseres Vereins
-image: /media/Aktuelles1.png
+image: /media/pexels-rdne-7648052.jpg
 ---
 # Herzlich willkommen!
 
