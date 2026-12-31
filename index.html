@@ -77,42 +77,90 @@ header {
   padding: 95px 20px;
 }
 
-  .hero::before {
-  content: "";
+ .hero-slides {
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(
-      rgba(10, 45, 35, 0.55),
-      rgba(10, 45, 35, 0.55)
-    ),
-    url("/media/pexels-nicoobs-4423236.jpg")
- center / cover no-repeat;
-  animation: bildZoom 7s ease-in-out infinite alternate;
-  transform-origin: center;
+  overflow: hidden;
   pointer-events: none;
 }
 
-@keyframes bildZoom {
-  from {
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0;
+  animation: heroWechsel 12s linear infinite;
+}
+
+.hero-slide:nth-child(1) {
+  background-image:
+    linear-gradient(rgba(10,45,35,0.55), rgba(10,45,35,0.55)),
+    url("/media/pexels-kampus-7983565.jpg");
+  animation-delay: 0s;
+}
+
+.hero-slide:nth-child(2) {
+  background-image:
+    linear-gradient(rgba(10,45,35,0.55), rgba(10,45,35,0.55)),
+    url("/media/pexels-artempodrez-8087973.jpg");
+  animation-delay: -9s;
+}
+
+.hero-slide:nth-child(3) {
+  background-image:
+    linear-gradient(rgba(10,45,35,0.55), rgba(10,45,35,0.55)),
+    url("/media/pexels-olly-3861563.jpg");
+  animation-delay: -6s;
+}
+
+.hero-slide:nth-child(4) {
+  background-image:
+    linear-gradient(rgba(10,45,35,0.55), rgba(10,45,35,0.55)),
+    url("/media/pexels-pixabay-461049.jpg");
+  animation-delay: -3s;
+}
+
+@keyframes heroWechsel {
+  0% {
+    opacity: 1;
     transform: scale(1);
   }
-  to {
+  21% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 0;
     transform: scale(1.12);
+  }
+  96% {
+    opacity: 0;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero::before {
+  .hero-slide {
     animation: none;
   }
-}
 
-    .hero-content {
-      position: relative;
-      max-width: 850px;
-      margin: auto;
-    }
+  .hero-slide:first-child {
+    opacity: 1;
+  }
+}
+   
+
+   .hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  margin: auto;
+}
 
     .hero h1 {
       font-size: clamp(2rem, 5vw, 3.3rem);
@@ -255,6 +303,15 @@ header {
 </header>
 
 <div class="hero">
+<div class="hero-slides" aria-hidden="true">
+  <div class="hero-slide"></div>
+  <div class="hero-slide"></div>
+  <div class="hero-slide"></div>
+  <div class="hero-slide"></div>
+</div>
+
+
+  
   <div class="hero-content">
     <h1>Islamischer Kulturverein Rheinfelden</h1>
     <p>Gemeinschaft leben. Begegnung fördern. Zukunft gestalten.</p>
