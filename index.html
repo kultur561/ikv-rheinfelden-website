@@ -91,7 +91,7 @@ header {
   background-size: cover;
   background-repeat: no-repeat;
   opacity: 0;
-  animation: heroWechsel 12s linear infinite;
+  animation: heroWechsel 15s linear infinite;
 }
 
 .hero-slide:nth-child(1) {
@@ -105,20 +105,27 @@ header {
   background-image:
     linear-gradient(rgba(10,45,35,0.55), rgba(10,45,35,0.55)),
     url("/media/pexels-artempodrez-8087973.jpg");
-  animation-delay: -9s;
+  animation-delay: -12s;
 }
 
 .hero-slide:nth-child(3) {
   background-image:
     linear-gradient(rgba(10,45,35,0.55), rgba(10,45,35,0.55)),
     url("/media/pexels-olly-3861563.jpg");
-  animation-delay: -6s;
+  animation-delay: -9s;
 }
 
 .hero-slide:nth-child(4) {
   background-image:
     linear-gradient(rgba(10,45,35,0.55), rgba(10,45,35,0.55)),
     url("/media/pexels-pixabay-461049.jpg");
+  animation-delay: -6s;
+}
+
+    .hero-slide:nth-child(5) {
+  background-image:
+    linear-gradient(rgba(10,45,35,0.55), rgba(10,45,35,0.55)),
+    url("/media/Innen1.jpg");
   animation-delay: -3s;
 }
 
@@ -305,6 +312,7 @@ header {
 
 <div class="hero">
 <div class="hero-slides" aria-hidden="true">
+  <div class="hero-slide"></div>
   <div class="hero-slide"></div>
   <div class="hero-slide"></div>
   <div class="hero-slide"></div>
